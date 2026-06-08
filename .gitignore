@@ -1,5 +1,10 @@
+# Developer file
+src/temp.c
+
 # Prerequisites
 *.d
+.vscode
+temp.c
 
 # Object files
 *.o
